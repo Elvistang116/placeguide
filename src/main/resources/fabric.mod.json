@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "placeguide",
+	"version": "${version}",
+	"name": "Placeguide",
+	"description": "Glowing schematic guide that shows where to place each block.",
+	"authors": ["Elvis Tang"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.placeguide.PlaceguideClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"key.category.placeguide.main": "Placeguide",
+	"key.placeguide.menu": "Open Placeguide Menu",
+	"key.placeguide.anchor": "Anchor Schematic at Crosshair",
+	"key.placeguide.toggle": "Toggle Glowing Guide",
+	"key.placeguide.rotate": "Rotate Schematic",
+	"key.placeguide.layerUp": "Guide Layer Up",
+	"key.placeguide.inf": "Toggle Inf Slot",
+	"key.placeguide.infHeld": "Put Held Sword In Inf Slot",
+	"key.placeguide.layerDown": "Guide Layer Down",
+	"key.placeguide.view": "Cycle Guide View",
+	"key.placeguide.xray": "Toggle Ore X-ray"
+}
